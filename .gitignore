@@ -1,0 +1,14 @@
+# Environment variables
+.env
+
+# Virtual environments
+rag_env/
+venv/
+venv1/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Editor configs
+.vscode/
